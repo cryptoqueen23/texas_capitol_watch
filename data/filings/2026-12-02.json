@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "timeZone": "America/Chicago",
+  "checkedAt": "2026-12-02T18:26:00.308Z",
+  "note": "Bills whose latest official action is Filed on the Texas date. Later actions can change this count; it is not an immutable first-filing record.",
+  "house": {
+    "source": "https://capitol.texas.gov/reports/Report.aspx?ID=housefiled&LegSess=90R",
+    "reportCount": 1323,
+    "count": 7,
+    "bills": [
+      "HB1324",
+      "HB1325",
+      "HB1326",
+      "HB1327",
+      "HB1328",
+      "HB1329",
+      "HB1330"
+    ]
+  },
+  "senate": {
+    "source": "https://capitol.texas.gov/reports/Report.aspx?ID=senatefiled&LegSess=90R",
+    "reportCount": 459,
+    "count": 0,
+    "bills": []
+  }
+}
