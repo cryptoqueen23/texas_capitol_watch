@@ -1,18 +1,37 @@
 {
   "date": "2026-12-04",
   "timeZone": "America/Chicago",
-  "checkedAt": "2026-12-04T11:39:05.217Z",
+  "checkedAt": "2026-12-05T04:39:52.517Z",
   "note": "Bills whose latest official action is Filed on the Texas date. Later actions can change this count; it is not an immutable first-filing record.",
   "house": {
     "source": "https://capitol.texas.gov/reports/Report.aspx?ID=housefiled&LegSess=90R",
-    "reportCount": 1369,
-    "count": 0,
-    "bills": []
+    "reportCount": 1384,
+    "count": 15,
+    "bills": [
+      "HB1374",
+      "HB1375",
+      "HB1376",
+      "HB1377",
+      "HB1378",
+      "HB1379",
+      "HB1380",
+      "HB1381",
+      "HB1382",
+      "HB1383",
+      "HB1384",
+      "HB1385",
+      "HB1386",
+      "HR32",
+      "HR33"
+    ]
   },
   "senate": {
     "source": "https://capitol.texas.gov/reports/Report.aspx?ID=senatefiled&LegSess=90R",
-    "reportCount": 469,
-    "count": 0,
-    "bills": []
+    "reportCount": 471,
+    "count": 2,
+    "bills": [
+      "SB486",
+      "SB487"
+    ]
   }
 }
